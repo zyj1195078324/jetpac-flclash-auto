@@ -133,7 +133,7 @@ proxies:
   - h3
 - name: JP443-13
   type: hysteria2
-  server: vpn-fr-001.fastervpn.world
+  server: 3.16.50.88
   port: 443
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: maps.google.com
@@ -142,15 +142,6 @@ proxies:
   - h3
 - name: JP443-14
   type: hysteria2
-  server: 3.16.50.88
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JP443-15
-  type: hysteria2
   server: 185.184.223.135
   port: 443
   password: 9df5fd4683520f3ca1b87bf140efd3e3
@@ -158,7 +149,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-16
+- name: JP443-15
   type: hysteria2
   server: 129.153.202.120
   port: 443
@@ -167,7 +158,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-17
+- name: JP443-16
   type: hysteria2
   server: 129.153.220.80
   port: 443
@@ -176,16 +167,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-18
-  type: hysteria2
-  server: vpn-us-004.fastervpn.world
-  port: 443
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JP443-19
+- name: JP443-17
   type: hysteria2
   server: vpn-hk-004.fastervpn.world
   port: 443
@@ -194,7 +176,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-20
+- name: JP443-18
   type: hysteria2
   server: 178.17.58.55
   port: 443
@@ -203,7 +185,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-21
+- name: JP443-19
   type: hysteria2
   server: 50.7.38.243
   port: 443
@@ -212,7 +194,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-22
+- name: JP443-20
   type: hysteria2
   server: 202.146.222.54
   port: 443
@@ -221,7 +203,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-23
+- name: JP443-21
   type: hysteria2
   server: 66.90.116.144
   port: 443
@@ -230,7 +212,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-24
+- name: JP443-22
   type: hysteria2
   server: 146.103.102.187
   port: 443
@@ -239,7 +221,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-25
+- name: JP443-23
   type: hysteria2
   server: 192.253.229.199
   port: 443
@@ -248,7 +230,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-26
+- name: JP443-24
   type: hysteria2
   server: 129.146.93.145
   port: 443
@@ -257,11 +239,38 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-27
+- name: JP443-25
+  type: hysteria2
+  server: cli3495.de2-vk6.wcloud.su
+  port: 443
+  password: 78a6a052-b09d-4004-b6f0-0afcf6dba8cd
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JP443-26
   type: hysteria2
   server: 92.42.102.225
   port: 443
   password: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JP443-27
+  type: hysteria2
+  server: 16.8.9.3
+  port: 443
+  password: SPlFI+LNK5Mc5/uuxM7qsg==
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JP443-28
+  type: hysteria2
+  server: 201.10.84.25
+  port: 443
+  password: d14db154-3f33-4f8e-ba6e-8f1ca0439dfe
   sni: maps.google.com
   skip-cert-verify: true
   alpn:
@@ -671,6 +680,33 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
+- name: JPANY-46
+  type: hysteria2
+  server: edge.rivenelo.top
+  port: 54183
+  password: 833d7398-4ba5-41fd-bc1e-480e85ed0d51
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-47
+  type: hysteria2
+  server: 20.210.30.30
+  port: 3488
+  password: 3e7e8508-ef5d-4328-9b74-9b249eabb1e6
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-48
+  type: hysteria2
+  server: 152.234.218.131
+  port: 24446
+  password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
 proxy-groups:
 - name: Jetpac 443
   type: url-test
@@ -702,6 +738,7 @@ proxy-groups:
   - JP443-25
   - JP443-26
   - JP443-27
+  - JP443-28
   url: http://www.gstatic.com/generate_204
   interval: 300
   timeout: 5000
@@ -755,6 +792,9 @@ proxy-groups:
   - JPANY-43
   - JPANY-44
   - JPANY-45
+  - JPANY-46
+  - JPANY-47
+  - JPANY-48
   url: http://www.gstatic.com/generate_204
   interval: 300
   timeout: 5000
