@@ -36,8 +36,10 @@ ALLOWED_ORIGINAL_SNI = {
 HEADER = """\
 # Jetpac Eterna × FlClash 自动更新配置
 #
-# 本文件由 GitHub Actions 每小时自动生成，请勿手动编辑。
-# 订阅地址：https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
+# 本文件由 GitHub Actions 自动生成，请勿手动编辑。
+# 国内订阅地址：https://cdn.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@main/jetpac-flclash.yaml
+# 备用订阅地址：https://gcore.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@main/jetpac-flclash.yaml
+# GitHub 原始地址：https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
 #
 # 公共 Hy2 节点，无需 VPS 或服务端密码。
 # 默认使用「Jetpac 443」。如果它连接失败，请在 FlClash 中打开
