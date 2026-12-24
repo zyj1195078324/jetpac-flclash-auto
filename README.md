@@ -5,14 +5,14 @@
 主地址：
 
 ```text
-https://ghproxy.net/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
+https://gh-proxy.com/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
 ```
 
-主地址缓存最长约 5 分钟，连同 GitHub 源文件的刷新窗口，通常会在 10 分钟内
-拿到新配置。下面三个地址使用同一个仓库文件，主地址无法访问时可以依次切换：
+主地址自身缓存约 1 分钟，实际生效时间还取决于 GitHub 源文件的刷新窗口。下面
+三个地址使用同一个仓库文件，主地址无法访问时可以依次切换：
 
 ```text
-https://gh-proxy.com/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
+https://ghproxy.net/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
 https://zyj1195078324.github.io/jetpac-flclash-auto/jetpac-flclash.yaml
 https://cdn.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@latest/jetpac-flclash.yaml
 ```
