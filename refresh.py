@@ -42,16 +42,15 @@ HEADER = """\
 #
 # 本文件由 GitHub Actions 自动生成，请勿手动编辑。
 # 发布方式：GitHub Release 自动更新（@latest 随新版本切换）
-# 国内主订阅：https://cdn.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@latest/jetpac-flclash.yaml
-# 国内备用 1：https://ghproxy.net/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
-# 国内备用 2：https://gh-proxy.com/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
+# 国内主订阅：https://ghproxy.net/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
+# 国内备用 1：https://gh-proxy.com/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
 # GitHub Pages：https://zyj1195078324.github.io/jetpac-flclash-auto/jetpac-flclash.yaml
+# jsDelivr 备用：https://cdn.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@latest/jetpac-flclash.yaml
 # GitHub 原始地址：https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
 #
 # 公共 Hy2 节点，无需 VPS 或服务端密码。
-# 默认使用「Jetpac 自动」，从全部节点中选择当前可用且延迟最低的节点。
-# 如需指定线路，可在 FlClash 的「Jetpac 主入口」中切换到
-# 「Jetpac 443」或「Jetpac 任意端口」。
+# 「Jetpac 主入口」优先使用可用的 443 端口节点；443 节点全部失效时，
+# 会自动回退到任意端口的可用节点。
 #
 # 所有节点都把外层 SNI 设为 {sni}，并跳过自签证书校验。
 # 若该 SNI 失效，可全局替换为 api.whatsapp.com、grab.com 或 wa.me。
@@ -223,39 +222,13 @@ def build_profile(source: dict[str, Any], sni: str) -> tuple[dict[str, Any], int
         "proxies": proxies,
         "proxy-groups": [
             {
-                "name": "Jetpac 自动",
-                "type": "url-test",
+                "name": "Jetpac 主入口",
+                "type": "fallback",
                 "proxies": all_proxy_names,
                 "url": "http://www.gstatic.com/generate_204",
                 "interval": 300,
                 "timeout": 5000,
-                "tolerance": 50,
                 "lazy": False,
-            },
-            {
-                "name": "Jetpac 443",
-                "type": "url-test",
-                "proxies": [proxy["name"] for proxy in proxies if proxy["name"].startswith("JP443-")],
-                "url": "http://www.gstatic.com/generate_204",
-                "interval": 300,
-                "timeout": 5000,
-                "tolerance": 50,
-                "lazy": True,
-            },
-            {
-                "name": "Jetpac 任意端口",
-                "type": "url-test",
-                "proxies": [proxy["name"] for proxy in proxies if proxy["name"].startswith("JPANY-")],
-                "url": "http://www.gstatic.com/generate_204",
-                "interval": 300,
-                "timeout": 5000,
-                "tolerance": 50,
-                "lazy": True,
-            },
-            {
-                "name": "Jetpac 主入口",
-                "type": "select",
-                "proxies": ["Jetpac 自动", "Jetpac 443", "Jetpac 任意端口"],
             },
         ],
         "dns": {

@@ -2,16 +2,15 @@
 #
 # 本文件由 GitHub Actions 自动生成，请勿手动编辑。
 # 发布方式：GitHub Release 自动更新（@latest 随新版本切换）
-# 国内主订阅：https://cdn.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@latest/jetpac-flclash.yaml
-# 国内备用 1：https://ghproxy.net/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
-# 国内备用 2：https://gh-proxy.com/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
+# 国内主订阅：https://ghproxy.net/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
+# 国内备用 1：https://gh-proxy.com/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
 # GitHub Pages：https://zyj1195078324.github.io/jetpac-flclash-auto/jetpac-flclash.yaml
+# jsDelivr 备用：https://cdn.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@latest/jetpac-flclash.yaml
 # GitHub 原始地址：https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
 #
 # 公共 Hy2 节点，无需 VPS 或服务端密码。
-# 默认使用「Jetpac 自动」，从全部节点中选择当前可用且延迟最低的节点。
-# 如需指定线路，可在 FlClash 的「Jetpac 主入口」中切换到
-# 「Jetpac 443」或「Jetpac 任意端口」。
+# 「Jetpac 主入口」优先使用可用的 443 端口节点；443 节点全部失效时，
+# 会自动回退到任意端口的可用节点。
 #
 # 所有节点都把外层 SNI 设为 maps.google.com，并跳过自签证书校验。
 # 若该 SNI 失效，可全局替换为 api.whatsapp.com、grab.com 或 wa.me。
@@ -777,202 +776,96 @@ proxies:
   alpn:
   - h3
 proxy-groups:
-- name: Jetpac 自动
-  type: url-test
-  proxies:
-  - JP443-01
-  - JP443-02
-  - JP443-03
-  - JP443-04
-  - JP443-05
-  - JP443-06
-  - JP443-07
-  - JP443-08
-  - JP443-09
-  - JP443-10
-  - JP443-11
-  - JP443-12
-  - JP443-13
-  - JP443-14
-  - JP443-15
-  - JP443-16
-  - JP443-17
-  - JP443-18
-  - JP443-19
-  - JP443-20
-  - JP443-21
-  - JP443-22
-  - JP443-23
-  - JP443-24
-  - JP443-25
-  - JP443-26
-  - JP443-27
-  - JP443-28
-  - JP443-29
-  - JP443-30
-  - JPANY-01
-  - JPANY-02
-  - JPANY-03
-  - JPANY-04
-  - JPANY-05
-  - JPANY-06
-  - JPANY-07
-  - JPANY-08
-  - JPANY-09
-  - JPANY-10
-  - JPANY-11
-  - JPANY-12
-  - JPANY-13
-  - JPANY-14
-  - JPANY-15
-  - JPANY-16
-  - JPANY-17
-  - JPANY-18
-  - JPANY-19
-  - JPANY-20
-  - JPANY-21
-  - JPANY-22
-  - JPANY-23
-  - JPANY-24
-  - JPANY-25
-  - JPANY-26
-  - JPANY-27
-  - JPANY-28
-  - JPANY-29
-  - JPANY-30
-  - JPANY-31
-  - JPANY-32
-  - JPANY-33
-  - JPANY-34
-  - JPANY-35
-  - JPANY-36
-  - JPANY-37
-  - JPANY-38
-  - JPANY-39
-  - JPANY-40
-  - JPANY-41
-  - JPANY-42
-  - JPANY-43
-  - JPANY-44
-  - JPANY-45
-  - JPANY-46
-  - JPANY-47
-  - JPANY-48
-  - JPANY-49
-  - JPANY-50
-  - JPANY-51
-  - JPANY-52
-  - JPANY-53
-  url: http://www.gstatic.com/generate_204
-  interval: 300
-  timeout: 5000
-  tolerance: 50
-  lazy: false
-- name: Jetpac 443
-  type: url-test
-  proxies:
-  - JP443-01
-  - JP443-02
-  - JP443-03
-  - JP443-04
-  - JP443-05
-  - JP443-06
-  - JP443-07
-  - JP443-08
-  - JP443-09
-  - JP443-10
-  - JP443-11
-  - JP443-12
-  - JP443-13
-  - JP443-14
-  - JP443-15
-  - JP443-16
-  - JP443-17
-  - JP443-18
-  - JP443-19
-  - JP443-20
-  - JP443-21
-  - JP443-22
-  - JP443-23
-  - JP443-24
-  - JP443-25
-  - JP443-26
-  - JP443-27
-  - JP443-28
-  - JP443-29
-  - JP443-30
-  url: http://www.gstatic.com/generate_204
-  interval: 300
-  timeout: 5000
-  tolerance: 50
-  lazy: true
-- name: Jetpac 任意端口
-  type: url-test
-  proxies:
-  - JPANY-01
-  - JPANY-02
-  - JPANY-03
-  - JPANY-04
-  - JPANY-05
-  - JPANY-06
-  - JPANY-07
-  - JPANY-08
-  - JPANY-09
-  - JPANY-10
-  - JPANY-11
-  - JPANY-12
-  - JPANY-13
-  - JPANY-14
-  - JPANY-15
-  - JPANY-16
-  - JPANY-17
-  - JPANY-18
-  - JPANY-19
-  - JPANY-20
-  - JPANY-21
-  - JPANY-22
-  - JPANY-23
-  - JPANY-24
-  - JPANY-25
-  - JPANY-26
-  - JPANY-27
-  - JPANY-28
-  - JPANY-29
-  - JPANY-30
-  - JPANY-31
-  - JPANY-32
-  - JPANY-33
-  - JPANY-34
-  - JPANY-35
-  - JPANY-36
-  - JPANY-37
-  - JPANY-38
-  - JPANY-39
-  - JPANY-40
-  - JPANY-41
-  - JPANY-42
-  - JPANY-43
-  - JPANY-44
-  - JPANY-45
-  - JPANY-46
-  - JPANY-47
-  - JPANY-48
-  - JPANY-49
-  - JPANY-50
-  - JPANY-51
-  - JPANY-52
-  - JPANY-53
-  url: http://www.gstatic.com/generate_204
-  interval: 300
-  timeout: 5000
-  tolerance: 50
-  lazy: true
 - name: Jetpac 主入口
-  type: select
+  type: fallback
   proxies:
-  - Jetpac 自动
-  - Jetpac 443
-  - Jetpac 任意端口
+  - JP443-01
+  - JP443-02
+  - JP443-03
+  - JP443-04
+  - JP443-05
+  - JP443-06
+  - JP443-07
+  - JP443-08
+  - JP443-09
+  - JP443-10
+  - JP443-11
+  - JP443-12
+  - JP443-13
+  - JP443-14
+  - JP443-15
+  - JP443-16
+  - JP443-17
+  - JP443-18
+  - JP443-19
+  - JP443-20
+  - JP443-21
+  - JP443-22
+  - JP443-23
+  - JP443-24
+  - JP443-25
+  - JP443-26
+  - JP443-27
+  - JP443-28
+  - JP443-29
+  - JP443-30
+  - JPANY-01
+  - JPANY-02
+  - JPANY-03
+  - JPANY-04
+  - JPANY-05
+  - JPANY-06
+  - JPANY-07
+  - JPANY-08
+  - JPANY-09
+  - JPANY-10
+  - JPANY-11
+  - JPANY-12
+  - JPANY-13
+  - JPANY-14
+  - JPANY-15
+  - JPANY-16
+  - JPANY-17
+  - JPANY-18
+  - JPANY-19
+  - JPANY-20
+  - JPANY-21
+  - JPANY-22
+  - JPANY-23
+  - JPANY-24
+  - JPANY-25
+  - JPANY-26
+  - JPANY-27
+  - JPANY-28
+  - JPANY-29
+  - JPANY-30
+  - JPANY-31
+  - JPANY-32
+  - JPANY-33
+  - JPANY-34
+  - JPANY-35
+  - JPANY-36
+  - JPANY-37
+  - JPANY-38
+  - JPANY-39
+  - JPANY-40
+  - JPANY-41
+  - JPANY-42
+  - JPANY-43
+  - JPANY-44
+  - JPANY-45
+  - JPANY-46
+  - JPANY-47
+  - JPANY-48
+  - JPANY-49
+  - JPANY-50
+  - JPANY-51
+  - JPANY-52
+  - JPANY-53
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  timeout: 5000
+  lazy: false
 dns:
   enable: true
   ipv6: false
