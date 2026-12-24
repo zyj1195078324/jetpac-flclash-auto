@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-
 
 ## 自动更新
 
-GitHub Actions 每 30 分钟检查一次公共 Hy2 节点源。配置发生变化时，工作流会：
+GitHub Actions 每 10 分钟检查一次公共 Hy2 节点源。配置发生变化时，工作流会：
 
 1. 提交新的 `jetpac-flclash.yaml`。
 2. 建立新的 `v1.<运行编号>.0` GitHub Release，并把它设为最新版本。
