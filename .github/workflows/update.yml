@@ -39,12 +39,24 @@ jobs:
         run: |
           set -euo pipefail
 
+          # GitHub disables schedules after 60 days without repository activity.
+          # Persisting a monthly timestamp keeps the auto-update schedule active.
+          keepalive_file=".github/keepalive-epoch"
+          last_keepalive="$(cat "$keepalive_file" 2>/dev/null || echo 0)"
+          now_epoch="$(date -u +%s)"
+          if (( now_epoch - last_keepalive >= 2678400 )); then
+            printf '%s\n' "$now_epoch" > "$keepalive_file"
+          fi
+
           changed=false
-          if ! git diff --quiet -- jetpac-flclash.yaml; then
+          pending_changes="$(
+            git status --porcelain -- jetpac-flclash.yaml "$keepalive_file"
+          )"
+          if [[ -n "$pending_changes" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add jetpac-flclash.yaml
-            git commit -m "Refresh Jetpac public nodes"
+            git add jetpac-flclash.yaml "$keepalive_file"
+            git commit -m "Refresh Jetpac subscription"
             git push
             changed=true
           else
