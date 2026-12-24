@@ -1,35 +1,46 @@
 # Jetpac Eterna × FlClash 自动更新配置
 
-FlClash 国内订阅地址：
+## 国内订阅地址
+
+主地址：
 
 ```text
-https://cdn.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@main/jetpac-flclash.yaml
+https://ghproxy.net/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
 ```
 
-如果当前运营商无法访问该域名，可依次尝试下面的备用地址：
+主地址的缓存最长约 5 分钟。下面三个地址使用同一个仓库文件，主地址无法访问时
+可以依次切换：
 
 ```text
-https://gcore.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@main/jetpac-flclash.yaml
-https://testingcf.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@main/jetpac-flclash.yaml
-https://quantil.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@main/jetpac-flclash.yaml
-https://fastly.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@main/jetpac-flclash.yaml
+https://gh-proxy.com/https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
+https://cdn.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@latest/jetpac-flclash.yaml
+https://zyj1195078324.github.io/jetpac-flclash-auto/jetpac-flclash.yaml
 ```
 
-GitHub 原始地址保留为境外网络备用：
+GitHub 原始地址只适合境外网络备用：
 
 ```text
 https://raw.githubusercontent.com/zyj1195078324/jetpac-flclash-auto/main/jetpac-flclash.yaml
 ```
 
-GitHub Actions 每 30 分钟检查一次公共 Hy2 节点源，生成新的
-`jetpac-flclash.yaml`，随后主动清理 jsDelivr 缓存。无需自建服务器，也无需
-在本地运行刷新脚本。
+## 自动更新
+
+GitHub Actions 每 30 分钟检查一次公共 Hy2 节点源。配置发生变化时，工作流会：
+
+1. 提交新的 `jetpac-flclash.yaml`。
+2. 建立新的 `v1.<运行编号>.0` GitHub Release，并把它设为最新版本。
+3. 清理 jsDelivr 的 `@latest` 缓存。
+4. 触发 GitHub Pages 重新发布。
+
+因此主地址、备用代理、jsDelivr `@latest` 和 GitHub Pages 使用同一份配置，不需要
+在 FlClash 中更换订阅地址，也不需要自建服务器或运行本地刷新脚本。原先的
+jsDelivr `@main` 地址会把可变分支缓存成旧文件，已经停止使用。
 
 ## FlClash 设置
 
-1. 复制上面的订阅地址。
-2. 在 FlClash 的配置页面通过 URL 导入国内订阅地址。
-3. 将该配置设为自动更新，并启用 VPN/TUN。
+1. 复制“国内订阅地址”里的主地址。
+2. 在 FlClash 的配置页面通过 URL 导入，并启用自动更新。
+3. 启用 VPN/TUN。
 4. `Jetpac 主入口` 默认使用 `Jetpac 443`。
 5. 如果默认组持续超时，将 `Jetpac 主入口` 切换到 `Jetpac 任意端口`。
 

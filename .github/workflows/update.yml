@@ -31,21 +31,53 @@ jobs:
       - name: Build FlClash profile
         run: python refresh.py --output jetpac-flclash.yaml
 
-      - name: Commit refreshed profile
+      - name: Commit refreshed profile and publish a release
+        id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
-          if git diff --quiet -- jetpac-flclash.yaml; then
-            echo "No profile changes."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add jetpac-flclash.yaml
-          git commit -m "Refresh Jetpac public nodes"
-          git push
+          set -euo pipefail
 
-      - name: Purge jsDelivr cache
+          changed=false
+          if ! git diff --quiet -- jetpac-flclash.yaml; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add jetpac-flclash.yaml
+            git commit -m "Refresh Jetpac public nodes"
+            git push
+            changed=true
+          else
+            echo "No profile changes."
+          fi
+
+          git fetch --tags --force
+          head_sha="$(git rev-parse HEAD)"
+          latest_tag="$(git tag --list 'v[0-9]*' --sort=-v:refname | head -n 1 || true)"
+          latest_sha=""
+          if [[ -n "$latest_tag" ]]; then
+            latest_sha="$(git rev-list -n 1 "$latest_tag")"
+          fi
+
+          if [[ "$latest_sha" != "$head_sha" ]]; then
+            latest_tag="v1.${{ github.run_number }}.0"
+            gh release create "$latest_tag" \
+              --target "$head_sha" \
+              --title "Jetpac 公共节点配置 $latest_tag" \
+              --notes "自动刷新 Jetpac 公共 Hy2 节点。发布时间：$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+              --latest
+          fi
+
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+          echo "version=$latest_tag" >> "$GITHUB_OUTPUT"
+
+      - name: Purge jsDelivr release cache
+        env:
+          VERSION: ${{ steps.publish.outputs.version }}
         run: |
-          curl --fail --silent --show-error \
-            --max-time 30 --retry 3 --retry-delay 5 \
-            "https://purge.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@main/jetpac-flclash.yaml"
+          for ref in latest "$VERSION"; do
+            curl --fail --silent --show-error \
+              --request POST \
+              --max-time 30 --retry 3 --retry-delay 5 --retry-all-errors \
+              "https://purge.jsdelivr.net/gh/zyj1195078324/jetpac-flclash-auto@${ref}/jetpac-flclash.yaml"
+          done
