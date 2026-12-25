@@ -219,6 +219,15 @@ proxies:
   - h3
 - name: JP443-22
   type: hysteria2
+  server: 5.129.235.85
+  port: 443
+  password: gf1:gfhysteria2024
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JP443-23
+  type: hysteria2
   server: 51a9914d-tpneo0-tpkogt-1ryup.hk3.hyhuawei.com
   port: 443
   password: 3ee091ca-ab9c-11ef-a791-f23c9164ca5d
@@ -226,7 +235,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-23
+- name: JP443-24
   type: hysteria2
   server: hk.shtora-vpn.com
   port: 443
@@ -235,20 +244,11 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JP443-24
+- name: JP443-25
   type: hysteria2
   server: 139.28.168.43
   port: 443
   password: 1c34f8b9-7be0-49ed-a14d-c68ead03fd31
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JP443-25
-  type: hysteria2
-  server: 187.54.4.240
-  port: 443
-  password: 8d235a6e-1f0a-4960-987f-24c488d39877
   sni: maps.google.com
   skip-cert-verify: true
   alpn:
@@ -258,6 +258,33 @@ proxies:
   server: 185.236.22.181
   port: 443
   password: e7884460-64ad-42d0-895d-119464e309b5
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JP443-27
+  type: hysteria2
+  server: nl3.rutovpn.com
+  port: 443
+  password: 1B20241_trial
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JP443-28
+  type: hysteria2
+  server: 201.24.203.235
+  port: 443
+  password: b71cae1a-3637-44df-9f7e-7f2f8267bb18
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JP443-29
+  type: hysteria2
+  server: 74.0.60.46
+  port: 443
+  password: f02a875a-844b-44ed-9052-fb122ad88473
   sni: maps.google.com
   skip-cert-verify: true
   alpn:
@@ -327,6 +354,15 @@ proxies:
   - h3
 - name: JPANY-08
   type: hysteria2
+  server: 152-69-231-175.liao.kdns.fr
+  port: 50160
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-09
+  type: hysteria2
   server: 62.210.7.139
   port: 60111
   password: github.com/Alvin9999-newpac/fanqiang
@@ -334,7 +370,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JPANY-09
+- name: JPANY-10
   type: hysteria2
   server: fre.guren1.me
   port: 8443
@@ -343,7 +379,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JPANY-10
+- name: JPANY-11
   type: hysteria2
   server: 31.57.248.176
   port: 50160
@@ -352,7 +388,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JPANY-11
+- name: JPANY-12
   type: hysteria2
   server: 43.156.36.253
   port: 8443
@@ -361,160 +397,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JPANY-12
-  type: hysteria2
-  server: fre.guren1.me
-  port: 8443
-  password: c3a8753e-317e-479e-bee7-01adf5e2af7e
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
 - name: JPANY-13
-  type: hysteria2
-  server: 47.89.232.46
-  port: 8443
-  password: 4afd4e1b1b0edd429b10d800a1cf64a7
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-14
-  type: hysteria2
-  server: 129.225.181.46
-  port: 8443
-  password: oracle_hy2_pass_2026
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-15
-  type: hysteria2
-  server: 179.254.94.184
-  port: 8443
-  password: 0b396097d052915ef304b40d2bda6a2d
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-16
-  type: hysteria2
-  server: 171.22.183.158
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-17
-  type: hysteria2
-  server: 91.211.27.231
-  port: 42848
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-18
-  type: hysteria2
-  server: 198.247.124.187
-  port: 23456
-  password: dongtaiwang.com
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-19
-  type: hysteria2
-  server: 31.56.184.37
-  port: 37447
-  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-20
-  type: hysteria2
-  server: 8.209.253.145
-  port: 16888
-  password: Qgzr9bt3Mk1I7JBPePZa1Q==
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-21
-  type: hysteria2
-  server: 16.216.65.131
-  port: 8443
-  password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-22
-  type: hysteria2
-  server: zaobasg.890718.xyz
-  port: 16435
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-23
-  type: hysteria2
-  server: 168.138.161.153
-  port: 16435
-  password: dca14e9f-0501-4b65-b740-b801c09fd80c
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-24
-  type: hysteria2
-  server: 107.149.185.105
-  port: 8443
-  password: YAzkouyV0NDkUEt0sZL0qQ
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-25
-  type: hysteria2
-  server: 130.78.30.86
-  port: 8445
-  password: fuONZkOyTqFgecj0pfrlpP12
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-26
-  type: hysteria2
-  server: 45.132.245.195
-  port: 57733
-  password: f50c6965-df53-46fb-8015-bb7633af6835
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-27
-  type: hysteria2
-  server: 103.73.67.112
-  port: 8402
-  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-28
-  type: hysteria2
-  server: 31.76.19.245
-  port: 24446
-  password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-29
   type: hysteria2
   server: 152.69.231.175
   port: 50160
@@ -523,7 +406,133 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JPANY-30
+- name: JPANY-14
+  type: hysteria2
+  server: fre.guren1.me
+  port: 8443
+  password: c3a8753e-317e-479e-bee7-01adf5e2af7e
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-15
+  type: hysteria2
+  server: 47.89.232.46
+  port: 8443
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-16
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-17
+  type: hysteria2
+  server: 179.254.94.184
+  port: 8443
+  password: 0b396097d052915ef304b40d2bda6a2d
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-18
+  type: hysteria2
+  server: 171.22.183.158
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-19
+  type: hysteria2
+  server: 91.211.27.231
+  port: 42848
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-20
+  type: hysteria2
+  server: 198.247.124.187
+  port: 23456
+  password: dongtaiwang.com
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-21
+  type: hysteria2
+  server: 31.56.184.37
+  port: 37447
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-22
+  type: hysteria2
+  server: 8.209.253.145
+  port: 16888
+  password: Qgzr9bt3Mk1I7JBPePZa1Q==
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-23
+  type: hysteria2
+  server: 16.216.65.131
+  port: 8443
+  password: 2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-24
+  type: hysteria2
+  server: 45.132.245.195
+  port: 57733
+  password: f50c6965-df53-46fb-8015-bb7633af6835
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-25
+  type: hysteria2
+  server: volgawavegrid.top
+  port: 54183
+  password: 1927605e-0956-4693-bab1-9f083afb8ee6
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-26
+  type: hysteria2
+  server: 103.73.67.112
+  port: 8402
+  password: c877423b-e4de-4dfc-a256-58fb77d3e0bf
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-27
+  type: hysteria2
+  server: 31.76.19.245
+  port: 24446
+  password: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-28
   type: hysteria2
   server: 152.234.218.131
   port: 24446
@@ -532,16 +541,25 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JPANY-31
+- name: JPANY-29
   type: hysteria2
-  server: hy2-nl2.tofreedom.ru
-  port: 1935
-  password: hy-20261223062921-93768d54:k5V4UHY2DYOQ_2tUgrW75bGS9B_O7wOv3rHz3MwzJuM
+  server: hy0.kipfel.dev
+  port: 33000
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
   sni: maps.google.com
   skip-cert-verify: true
   alpn:
   - h3
-- name: JPANY-32
+- name: JPANY-30
+  type: hysteria2
+  server: hy1.kipfel.dev
+  port: 33000
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-31
   type: hysteria2
   server: hy2-us.tofreedom.ru
   port: 1935
@@ -550,7 +568,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JPANY-33
+- name: JPANY-32
   type: hysteria2
   server: 51.81.87.73
   port: 2443
@@ -559,7 +577,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JPANY-34
+- name: JPANY-33
   type: hysteria2
   server: 209.50.228.248
   port: 2443
@@ -568,11 +586,20 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: JPANY-35
+- name: JPANY-34
   type: hysteria2
   server: 15.204.243.106
   port: 2443
   password: b652305a-0c63-4527-8cb3-0ea582076124
+  sni: maps.google.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+- name: JPANY-35
+  type: hysteria2
+  server: 117.18.125.227
+  port: 33000
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
   sni: maps.google.com
   skip-cert-verify: true
   alpn:
@@ -633,18 +660,18 @@ proxies:
   - h3
 - name: JPANY-42
   type: hysteria2
-  server: 195.128.101.253
-  port: 2443
-  password: b652305a-0c63-4527-8cb3-0ea582076124
+  server: 134.65.224.86
+  port: 33000
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
   sni: maps.google.com
   skip-cert-verify: true
   alpn:
   - h3
 - name: JPANY-43
   type: hysteria2
-  server: ildefrance2.tofreedom.ru
-  port: 1935
-  password: hy-20261223062921-cb3154e2:dpMD1ILaQz8yfJrIZJKAadjRdeulnXDELGLSjkHIMRM
+  server: 195.128.101.253
+  port: 2443
+  password: b652305a-0c63-4527-8cb3-0ea582076124
   sni: maps.google.com
   skip-cert-verify: true
   alpn:
@@ -660,7 +687,7 @@ proxies:
   - h3
 - name: JPANY-45
   type: hysteria2
-  server: hy0.kipfel.dev
+  server: hy2.kipfel.dev
   port: 33000
   password: 21a94b87-449a-4542-8537-af5f97599d5b
   sni: maps.google.com
@@ -669,45 +696,18 @@ proxies:
   - h3
 - name: JPANY-46
   type: hysteria2
-  server: hy2.kipfel.dev
-  port: 33000
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  server: 187.54.9.125
+  port: 8443
+  password: b71cae1a-3637-44df-9f7e-7f2f8267bb18
   sni: maps.google.com
   skip-cert-verify: true
   alpn:
   - h3
 - name: JPANY-47
   type: hysteria2
-  server: 31.59.120.18
+  server: 31.58.87.8
   port: 1935
-  password: hy-20261223062921-cb3154e2:dpMD1ILaQz8yfJrIZJKAadjRdeulnXDELGLSjkHIMRM
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-48
-  type: hysteria2
-  server: 31.59.44.47
-  port: 1935
-  password: hy-20261223062921-93768d54:k5V4UHY2DYOQ_2tUgrW75bGS9B_O7wOv3rHz3MwzJuM
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-49
-  type: hysteria2
-  server: 187.54.13.69
-  port: 8443
-  password: 8d235a6e-1f0a-4960-987f-24c488d39877
-  sni: maps.google.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: JPANY-50
-  type: hysteria2
-  server: rivernova.top
-  port: 54183
-  password: 9ec5b632-afaf-4b7f-bd20-9f597b58b184
+  password: hy-20261223062921-c0c0dfb3:KJI6QxSNrQ8Lkze-fq0-iIRUHSsmfJkGvuDAhlo1DLk
   sni: maps.google.com
   skip-cert-verify: true
   alpn:
@@ -742,6 +742,9 @@ proxy-groups:
   - JP443-24
   - JP443-25
   - JP443-26
+  - JP443-27
+  - JP443-28
+  - JP443-29
   - JPANY-01
   - JPANY-02
   - JPANY-03
@@ -789,9 +792,6 @@ proxy-groups:
   - JPANY-45
   - JPANY-46
   - JPANY-47
-  - JPANY-48
-  - JPANY-49
-  - JPANY-50
   url: http://www.gstatic.com/generate_204
   interval: 300
   timeout: 5000
